@@ -30,6 +30,11 @@ resource "aws_db_instance" "primary" {
   skip_final_snapshot     = true
 }
 
+# User upload storage
+resource "aws_s3_bucket" "uploads" {
+  bucket = "meridian-uploads-prod"
+}
+
 # Deploy automation IAM user + key
 resource "aws_iam_user" "deploy" {
   name = "meridian-deploy"
