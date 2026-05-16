@@ -21,7 +21,7 @@ resource "aws_db_instance" "primary" {
   identifier              = "meridian-prod-db"
   engine                  = "postgres"
   engine_version          = "15.4"
-  instance_class          = "db.t3.medium"
+  instance_class          = "db.t3.large"
   allocated_storage       = 100
   username                = "dbadmin"
   password                = var.db_password
